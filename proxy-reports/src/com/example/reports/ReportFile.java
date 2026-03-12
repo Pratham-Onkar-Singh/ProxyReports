@@ -32,6 +32,8 @@ public class ReportFile {
 
     private String loadFromDisk() {
         System.out.println("[disk] loading report " + reportId + " ...");
+
+        // heavy loading simulation:
         try { Thread.sleep(120); } catch (InterruptedException e) { Thread.currentThread().interrupt(); }
         return "Internal report body for " + title;
     }
